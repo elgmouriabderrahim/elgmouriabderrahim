@@ -202,26 +202,8 @@ I'm continuously improving my technical knowledge and exploring new areas of sof
 
 ---
 
-## `$ education`
-
-**YouCode — UM6P**
-
-Intelligence artificielle
-
-2025 – Present
-
----
-
-## `$ github-trophies`
-
-<p align="center">
-  <img src="https://github-profile-trophy-fast.vercel.app/?username=elgmouriabderrahim&theme=radical&no-frame=true&no-bg=true&margin-w=4" width="100%" />
-</p>
-
----
 
 ## `$ github-stats`
-
 <p align="center">
   <img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=elgmouriabderrahim&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" />
   <img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=elgmouriabderrahim&layout=compact&theme=tokyonight&hide_border=true" />
@@ -229,14 +211,6 @@ Intelligence artificielle
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=elgmouriabderrahim&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-## `$ top-contributed-repositories`
-
-<p align="center">
-  <img src="https://github-contribution-card.vercel.app/api?username=elgmouriabderrahim&limit=5&theme=radical&combine_all_yearly_contributions=true" />
 </p>
 
 ---
