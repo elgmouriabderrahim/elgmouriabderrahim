@@ -265,9 +265,3 @@ Ouvert aux opportunités en intelligence artificielle et en développement Full 
 <p align="center">
   <i>"Great software is built through curiosity, continuous learning, and engineering discipline."</i>
 </p>
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=elgmouriabderrahim&style=flat&color=00FFFF&label=PROFILE+VIEWS" />
-</p>
