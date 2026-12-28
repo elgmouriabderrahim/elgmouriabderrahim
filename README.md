@@ -1,7 +1,7 @@
 # Abderrahim Elgmouri
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0F172A,100:2563EB&text=Abderrahim%20Elgmouri&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20AI%20Engineering%20Student&descAlignY=60&descSize=16" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0F172A,100:2563EB&text=Abderrahim%20Elgmouri&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=D%C3%A9veloppeur%20Full%20Stack%20%7C%20%C3%89tudiant%20en%20intelligence%20artificielle&descAlignY=60&descSize=16" width="100%" />
 </p>
 
 <p align="center">
@@ -20,17 +20,17 @@
 
 ## `$ whoami`
 
-I'm **Abderrahim Elgmouri**, a Full-Stack Developer currently pursuing an engineering track in **Artificial Intelligence at YouCode (UM6P)**.
+Je suis **Abderrahim Elgmouri**, étudiant en intelligence artificielle à **YouCode (UM6P)** et développeur **Full Stack**.
 
-I enjoy building practical software solutions, understanding how systems work under the hood, and designing applications that are scalable, maintainable, and reliable.
+Je construis des applications IA complètes : je pars de la donnée et du modèle, puis je construis l'API et l'interface pour que des gens puissent vraiment utiliser le produit. C'est mon avantage : je ne m'arrête pas au notebook, je livre l'application entière.
 
-My main focus is backend development, API architecture, database management, and frontend integration. I'm also expanding my knowledge of software engineering, AI, cloud technologies, and modern development workflows.
 
-- Building full-stack applications with Laravel, React, and Vue.js.
-- Designing RESTful APIs and backend architectures.
-- Working with relational and NoSQL databases.
-- Exploring AI engineering and intelligent applications.
-- Improving my software engineering and Git workflows.
+
+- Applications IA : LLM, RAG, machine learning, deep learni
+- Applications web complètes : Laravel, React, Vue.js, PostgreSQL
+- APIs REST, authentification, rôles et permissions
+- Données : nettoyage, pipelines, SQL, évaluation de modèles
+- Ouvert aux opportunités IA et développement, partout
 
 ---
 
@@ -130,6 +130,23 @@ My main focus is backend development, API architecture, database management, and
 
 ## `$ featured-projects`
 
+### Customer Support LLM — Chatbot fine-tuné
+Chatbot de support client obtenu en fine-tunant Qwen2.5-1.5B-Instruct avec LoRA/QLoRA, évalué avec BLEU/ROUGE/BERTScore, servi avec vLLM et Streamlit.
+**Repo:** https://github.com/elgmouriabderrahim/customer-support-llm
+
+### SmartLogi — Gestion de livraison Full Stack + IA
+Système complet de gestion de livraison : cycle de vie des colis, assignation des livreurs, historique de suivi en temps réel et API REST.
+**Stack:** FastAPI · PostgreSQL · React
+**Repo:** https://github.com/elgmouriabderrahim/smartlogi-delivery-management
+
+### News Classification — NLP
+Classification d'articles de presse : préparation des données, traitement du texte, entraînement et évaluation du modèle.
+**Repo:** https://github.com/elgmouriabderrahim/news-classification-nlp
+
+### Aqari — Prédiction de prix immobiliers
+Projet de machine learning pour le marché immobilier marocain : prédire les prix de vente des maisons à partir des données des biens.
+**Repo:** https://github.com/elgmouriabderrahim/aqari
+
 ### 01. SmartQueue — Appointment & Queue Management Platform
 
 A full-stack application designed to simplify appointment scheduling and queue management for public institutions.
@@ -189,7 +206,7 @@ I'm continuously improving my technical knowledge and exploring new areas of sof
 
 **YouCode — UM6P**
 
-Engineering Track in Artificial Intelligence
+Intelligence artificielle
 
 2025 – Present
 
@@ -236,10 +253,13 @@ Engineering Track in Artificial Intelligence
 
 I'm always interested in connecting with developers, exchanging ideas, collaborating on projects, and exploring new technologies.
 
+Ouvert aux opportunités en intelligence artificielle et en développement Full Stack, partout.
+
 <p align="center">
   <a href="https://linkedin.com/in/elgmouriabderrahim">LinkedIn</a> ·
   <a href="mailto:ea.officialbox@gmail.com">Email</a> ·
-  <a href="https://github.com/elgmouriabderrahim">GitHub</a>
+  <a href="https://github.com/elgmouriabderrahim">GitHub</a> ·
+  <a href="https://elgmouriabderrahim.github.io/portfolio/">Portfolio</a>
 </p>
 
 <p align="center">
